@@ -1,0 +1,7 @@
+start: 2018
+seed: 73
+window: 5
+validation: [2022, 2023, 2024, 2025]
+holdout: 2026
+trials: 8
+draws: 25000

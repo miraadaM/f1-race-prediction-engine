@@ -1,0 +1,32 @@
+{
+  "selected": "Qualifying",
+  "parameters": {
+    "XGBoost": {
+      "n_estimators": 60,
+      "max_depth": 2,
+      "learning_rate": 0.042841731855822796,
+      "reg_lambda": 1.925572314714349
+    },
+    "Ranker": {
+      "n_estimators": 60,
+      "max_depth": 3,
+      "learning_rate": 0.10955401280347614,
+      "reg_lambda": 14.666996513293011
+    }
+  },
+  "config": {
+    "start": 2018,
+    "seed": 73,
+    "window": 5,
+    "validation": [
+      2022,
+      2023,
+      2024,
+      2025
+    ],
+    "holdout": 2026,
+    "trials": 8,
+    "draws": 25000
+  },
+  "selection": "MAE + 0.5 winner NLL + 5 podium Brier"
+}
